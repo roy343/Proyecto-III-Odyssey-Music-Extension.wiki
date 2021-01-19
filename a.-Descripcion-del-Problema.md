@@ -1,1 +1,5 @@
-Welcome to the Proyecto-III-Odyssey-Music-Extension wiki!
+Odyssey Music Extension es una extensión de navegador web para sistemas Chromium. El programa debe poder reproducir, buscar e incluso recomendar música desde el navegador web.
+Un ejemplo del producto terminado se muestra en la siguiente imagen:
+(imagen)
+Para un mejor entendimiento, se planteó el siguiente esquema que muestra como el programa debería funcionar
+(esquema)
