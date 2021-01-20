@@ -4,4 +4,5 @@ Un ejemplo del producto terminado se muestra en la siguiente imagen:
 ![](https://github.com/roy343/Proyecto-III-Odyssey-Music-Extension/blob/main/Ejemplo.PNG)
 
 Para un mejor entendimiento, se planteó el siguiente esquema que muestra como el programa debería funcionar
-(esquema)
+
+![](https://github.com/roy343/Proyecto-III-Odyssey-Music-Extension/blob/main/Diagrama.PNG)
